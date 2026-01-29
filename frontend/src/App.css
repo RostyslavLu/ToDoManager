@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #ebecf0;
+  font-family: Arial, sans-serif;
+}
+.filters {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.task {
+  background: #832f2f;
+  padding: 0.75rem;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 0.5rem;
+}
